@@ -1,0 +1,11 @@
+.DS_Store
+*.class
+*.jar
+*.o
+*.exe
+*.out
+out/
+build/
+.vscode/
+.idea/
+*.zip
